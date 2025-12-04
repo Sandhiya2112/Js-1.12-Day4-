@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Task(Day4)</title>
+
+</head>
+<body>
+<h1>Task 1</h1>
+<h2>Print numbers from 1 to 10 using a for loop.</h2>
+<script>
+    for (let i = 1; i <= 10; i++) {
+  console.log(i);
+    }
+    document.write(12345678910);
+</script>
+<hr>
+<h1>Task 2</h1>
+<h2>Print even numbers from 2 to 20 using a for loop.</h2>
+<script>
+    for (let i = 2;i <= 20; i += 2) {
+        if(i % 2 === 0){
+        console.log(i);
+    }
+}
+    document.write(2468101214161820);
+</script>
+<hr>
+<h1>Task 3</h1>
+<h2>Print numbers from 10 to 1 using a while loop.</h2>
+<script>
+let i = 10;
+while (i >= 1) {
+    console.log(i);
+  i--;
+}
+document.write(10987654321);
+</script>
+<hr>
+<h1>Task 4</h1>
+<h2>Print "Hello World!" 5 times using a do-while loop.</h2>
+<script>
+do {
+  document.write("Hello world!<br>");
+  i++;
+ } while (i < 5);
+</script>
+<hr>
+<h1>Task 5</h1>
+<h2>Iterate over an array and print each element using a for...in loop.</h2>
+<script>
+ let fruits = ['Apple', 'Banana', 'Cherry', 'Date'];
+
+for (let index in fruits) {
+  document.write(fruits[index] + "<br>");
+}
+</script>
+<hr>
+<h1>Task 6</h1>
+<h2>Iterate over an object and print its properties using a for...in loop.</h2>
+<script>
+ let person = {
+  name: "Vikcy",
+  age: 28,
+  occupation: "Web Developer"
+};
+
+for (let prop in person) {
+  document.write(prop + ": " + person[prop] + "<br>");
+}   
+</script>
+<hr>
+<h1>Task 7</h1> 
+<h2>Sum numbers from 1 to 10 using a for loop.</h2>
+<script>
+ let sum = 0;
+for (let i = 1; i <= 10; i++) {
+  sum += i;
+}
+document.write("The sum of numbers from 1 to 10 is: " + sum);   
+</script>
+<hr>
+<h1>Task 8</h1>
+<h2>Find the first number greater than 50 in an array using break</h2>
+<script>
+ let numbers = [10, 20, 30, 60, 70, 80];
+let found = false;
+
+for (let i = 0; i < numbers.length; i++) {
+  if (numbers[i] > 50) {
+    document.write("The first number greater than 50 is: " + numbers[i]);
+    found = true;
+    break;
+  }
+}
+
+if (!found) {
+  document.write("No number greater than 50 found in the array.");
+}   
+</script>
+<hr>
+<h1>Task 9</h1>
+<h2>Skip printing numbers divisible by 3 using continue</h2>
+<script>
+  for (let i = 1; i <= 10; i++) {
+  if (i % 3 === 0) {
+    continue;
+  }
+  document.write(i + "<br>");
+}  
+</script>
+<hr>
+<h1>Task 10</h1>
+<h2>Create a multiplication table for 5 using a for loop.</h2>
+<script>
+ for (let i = 1; i <= 10; i++) {
+        document.write("5 × " + i + " = " + (5 * i) + "<br>");
+    }
+</script>
+<hr>
+<h1>Task 11</h1>
+<h2>Reverse a string using a loop</h2>
+<script>
+ let str = "Welcome";
+let result = '';
+for (let i = str.length - 1; i >= 0; i--) {
+  result += str[i];
+}
+document.write("Reversed string: " + result);   
+</script>
+<hr>
+<h1>Task 12</h1>
+<h2>Count the number of vowels in a string using a loop</h2>
+<script>
+   let Str = "Hello JavaScript";  // You can change the string
+    let count = 0;
+    let vowels = "aeiouAEIOU";
+
+    for (let i = 0; i < str.length; i++) {
+        if (vowels.includes(str[i])) {
+            count++;
+        }
+    }
+
+    document.write("String: " + str + "<br>");
+    document.write("Number of vowels: " + count);
+</script> 
+</script>
+<hr>
+<h1>Task 13</h1>
+<h2>Find the largest number in an array using a loop</h2>
+<script>
+ let Numbers = [12, 45, 7, 89, 23, 56];  // sample array
+    let largest = numbers[0];  // assume first number is largest
+
+    for (let i = 1; i < numbers.length; i++) {
+        if (numbers[i] > largest) {
+            largest = numbers[i];
+        }
+    }
+
+    document.write("Array: " + Numbers + "<br>");
+    document.write("Largest Number: " + largest);
+</script>
+<hr>
+<h1>Task 14</h1>
+<h2>Print all odd numbers between 1-50 using a loop</h2>
+<script>
+ document.write("Odd numbers between 1-50: <br>");
+for (let i = 1; i <= 50; i += 2) {
+  document.write(i + "<br>");
+}   
+</script>
+<hr>
+<h1>Task 15</h1>
+<h2>Calculate and print the sum of even numbers between 1-100</h2>
+<script>
+  let Sum = 0;
+
+    for (let i = 1; i <= 100; i++) {
+        if (i % 2 === 0) {   // check even number
+            sum += i;
+        }
+    }
+
+    document.write("The sum of even numbers from 1 to 100 is: " + Sum);
+</script>
+<hr>
+
+
+</body>
+</html>
